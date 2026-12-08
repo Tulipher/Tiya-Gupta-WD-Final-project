@@ -1,0 +1,632 @@
+/* =========================================================
+   EKĀKṢARA by Rajasthali Emporium
+   Colour palette (used as plain hex values):
+     Dark cherry red (primary)  #7A0C23
+     Off white (accent)         #FAF4EC
+     Soft plum                  #E8D5E3
+     Deep plum                  #2E0B27
+   Mobile-first: base styles are for phones.
+   Bigger screens are added at 768px and 1100px.
+   ========================================================= */
+
+
+/* ---------- 1. BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #2E0B27;
+  background-color: #FAF4EC;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.15;
+}
+
+a {
+  color: #7A0C23;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a:focus, button:focus, input:focus, textarea:focus {
+  outline: 3px solid #7A0C23;
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 56px 0;
+  scroll-margin-top: 110px;
+}
+
+.section-plum {
+  background-color: #E8D5E3;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #7A0C23;
+  margin-bottom: 12px;
+}
+
+.section-intro {
+  max-width: 620px;
+  margin-bottom: 32px;
+}
+
+
+/* ---------- 2. BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: #7A0C23;
+  color: #FAF4EC;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid #7A0C23;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #2E0B27;
+  border-color: #2E0B27;
+}
+
+.btn-light {
+  background-color: #FAF4EC;
+  color: #7A0C23;
+  border-color: #FAF4EC;
+}
+
+.btn-light:hover {
+  background-color: #E8D5E3;
+  border-color: #E8D5E3;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #FAF4EC;
+  border-color: #FAF4EC;
+}
+
+.btn-outline:hover {
+  background-color: #FAF4EC;
+  color: #2E0B27;
+  border-color: #FAF4EC;
+}
+
+.btn-small {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+}
+
+
+/* ---------- 3. NAVIGATION BAR (sticky) ---------- */
+/* The header is the sticky part, so the bar stays at the top while scrolling */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  background-color: #7A0C23;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.nav-brand {
+  text-decoration: none;
+  color: #FAF4EC;
+  line-height: 1.1;
+}
+
+.nav-brand .brand-name {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.nav-brand .brand-by {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  order: 3;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.nav-links a {
+  color: #FAF4EC;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #E8D5E3;
+}
+
+
+/* ---------- 4. HERO (the text-only brand lockup) ---------- */
+#hero {
+  padding: 64px 0 72px;
+  background-color: #2E0B27;
+  color: #FAF4EC;
+}
+
+.lockup h1 {
+  font-size: 2.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.05;
+}
+
+.lockup .lockup-rule {
+  width: 90px;
+  height: 3px;
+  margin: 18px 0 14px;
+  background-color: #E8D5E3;
+}
+
+.lockup .lockup-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #E8D5E3;
+}
+
+.hero-line {
+  max-width: 520px;
+  margin: 28px 0 28px;
+  font-size: 1.05rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+/* ---------- 5. VAULT AND DAILY WEAR ---------- */
+.collection-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.collection-box {
+  padding: 28px 24px;
+  border-radius: 6px;
+}
+
+.collection-box h3 {
+  font-size: 1.9rem;
+  margin-bottom: 8px;
+}
+
+.box-vault {
+  background-color: #7A0C23;
+  color: #FAF4EC;
+}
+
+.box-daily {
+  background-color: #E8D5E3;
+  color: #2E0B27;
+  border: 2px solid #7A0C23;
+}
+
+
+/* ---------- 6. JEWELLERY GALLERY (one column per product type) ---------- */
+.type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 14px;
+  align-items: start;
+}
+
+.type-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.type-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #7A0C23;
+}
+
+.card {
+  display: block;
+  background-color: #FFFFFF;
+  border: 1px solid #C9A8BE;
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #2E0B27;
+}
+
+.card:hover {
+  border-color: #7A0C23;
+}
+
+/* Every image card uses the same frame size. The photo fills the frame
+   (object-fit: cover) so all the cards look the same. */
+.image-frame {
+  position: relative;
+  height: 200px;
+  background-color: #E8D5E3;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 3px;
+}
+
+.badge-vault {
+  background-color: #7A0C23;
+  color: #FAF4EC;
+}
+
+.badge-daily {
+  background-color: #E8D5E3;
+  color: #2E0B27;
+  border: 1px solid #2E0B27;
+}
+
+.card-link {
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #7A0C23;
+}
+
+.card:hover .card-link {
+  text-decoration: underline;
+}
+
+/* ---------- SHOWCASE TRAYS ---------- */
+.tray-heading {
+  font-size: 1.8rem;
+  margin: 56px 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #7A0C23;
+}
+
+.tray-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.tray {
+  display: block;
+  height: 170px;
+  overflow: hidden;
+  border: 1px solid #C9A8BE;
+  border-radius: 6px;
+  background-color: #E8D5E3;
+}
+
+.tray img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tray:hover {
+  border-color: #7A0C23;
+}
+
+
+/* ---------- 7. ABOUT / STORE INFO ---------- */
+.about-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-text p {
+  margin-bottom: 14px;
+  max-width: 600px;
+}
+
+.info-box {
+  padding: 24px;
+  background-color: #E8D5E3;
+  border-radius: 6px;
+  border-left: 6px solid #7A0C23;
+}
+
+.info-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.info-box p {
+  margin-bottom: 14px;
+}
+
+.address-placeholder {
+  font-weight: 600;
+}
+
+
+/* ---------- 8. INQUIRY FORM ---------- */
+form {
+  max-width: 640px;
+}
+
+fieldset {
+  margin-bottom: 20px;
+  padding: 18px;
+  border: 1px solid #7A0C23;
+  border-radius: 6px;
+}
+
+legend {
+  padding: 0 8px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #7A0C23;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  color: #2E0B27;
+  background-color: #FFFFFF;
+  border: 1px solid #7A0C23;
+  border-radius: 4px;
+}
+
+.radio-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.radio-row label {
+  display: inline;
+  margin-bottom: 0;
+}
+
+button[type="submit"] {
+  padding: 12px 30px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #FAF4EC;
+  background-color: #7A0C23;
+  border: 2px solid #7A0C23;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #2E0B27;
+  border-color: #2E0B27;
+}
+
+
+/* ---------- 9. FOOTER ---------- */
+footer {
+  padding: 36px 20px 90px;
+  text-align: center;
+  background-color: #2E0B27;
+  color: #FAF4EC;
+  font-size: 0.9rem;
+}
+
+footer .footer-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+footer p {
+  margin-top: 6px;
+}
+
+
+/* ---------- 10. FLOATING WHATSAPP BUTTON ---------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 200;
+  padding: 12px 20px;
+  background-color: #FAF4EC;
+  color: #7A0C23;
+  font-weight: 600;
+  text-decoration: none;
+  border: 3px solid #7A0C23;
+  border-radius: 40px;
+}
+
+.whatsapp-float:hover {
+  background-color: #7A0C23;
+  color: #FAF4EC;
+}
+
+
+/* ---------- 11. TABLET (768px and up) ---------- */
+@media (min-width: 768px) {
+  section {
+    padding: 80px 0;
+    scroll-margin-top: 80px;
+  }
+
+  .nav-inner {
+    flex-wrap: nowrap;
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    order: 0;
+    width: auto;
+    margin-top: 0;
+    gap: 22px;
+  }
+
+  .nav-links a {
+    font-size: 0.95rem;
+  }
+
+  .lockup h1 {
+    font-size: 4.6rem;
+  }
+
+  .lockup .lockup-sub {
+    font-size: 1.7rem;
+  }
+
+  #hero {
+    padding: 96px 0 104px;
+  }
+
+  .collection-boxes {
+    flex-direction: row;
+  }
+
+  .collection-box {
+    flex: 1;
+  }
+
+  .type-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px 20px;
+  }
+
+  .image-frame {
+    height: 240px;
+  }
+
+  .tray-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .tray {
+    height: 200px;
+  }
+
+
+  .about-layout {
+    flex-direction: row;
+    gap: 48px;
+  }
+
+  .about-text {
+    flex: 1.4;
+  }
+
+  .info-box {
+    flex: 1;
+  }
+}
+
+
+/* ---------- 12. DESKTOP (1100px and up) ---------- */
+@media (min-width: 1100px) {
+  .nav-links {
+    gap: 34px;
+  }
+
+  .lockup h1 {
+    font-size: 6.4rem;
+  }
+
+  .lockup .lockup-sub {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 2.8rem;
+  }
+
+  .type-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 36px 16px;
+  }
+
+  .image-frame {
+    height: 200px;
+  }
+
+  .tray-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+}
